@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coker Adetola Emmanuel | Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header class="hero" id="home">
+    <nav class="nav-bar">
+      <a class="logo" href="#home">Adetola Coker</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero-copy">
+      <p class="eyebrow">Hello, I’m</p>
+      <h1>Coker Adetola Emmanuel</h1>
+      <p class="tagline">A modern, detail-oriented and solution-focused IT admin, digital marketer, ICT instructor, software/AI engineer, web developer crafting polished IT solutions, web applications, interactive experiences, and clean UI.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn btn-secondary" href="#contact">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section about">
+      <div class="section-heading">
+        <span>About Me</span>
+        <h2>Professional web developer with a passion for elegant, usable design.</h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>I build responsive, accessible websites and single-page applications using modern web technologies. My focus is on performance, clean code, and delightful user experiences.</p>
+          <p>I enjoy solving problems, learning new frameworks, and turning ideas into launch-ready sites.</p>
+        </div>
+        <div class="about-stats">
+          <div>
+            <strong>5+</strong>
+            <span>Years Experience</span>
+          </div>
+          <div>
+            <strong>20+</strong>
+            <span>Projects Delivered</span>
+          </div>
+          <div>
+            <strong>10+</strong>
+            <span>Technologies Used</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="section-heading">
+        <span>Projects</span>
+        <h2>Recent work that demonstrates design, strategy, and development.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Project One</h3>
+          <p>A real estate responsive web app built with Flask, HTML, CSS, and JavaScript. Includes dynamic content, a polished UI, and smooth interactions.</p>
+          <div class="project-tags">
+            <span>Flask</span>
+            <span>Responsive</span>
+            <span>UI</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Project Two</h3>
+          <p>An AI integrated into a social network app of an organization with modern landing page designed for conversion with clear messaging, fast performance, and cross-device compatibility.</p>
+          <div class="project-tags">
+            <span>Streamlit</span>
+            <span>GPT-4o-mini</span>
+            <span>PostgreSQL</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <h3>Project Three</h3>
+          <p>An interactive portfolio interface that showcases web features, contact flow, and a professional brand identity.</p>
+          <div class="project-tags">
+            <span>JavaScript</span>
+            <span>Accessibility</span>
+            <span>Design</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="section-heading">
+        <span>Skills</span>
+        <h2>Technologies and tools I use every day.</h2>
+      </div>
+      <div class="skills-grid">
+        <span>Python</span>
+        <span>Flask</span>
+        <span>JavaScript</span>
+        <span>HTML & CSS</span>
+        <span>Git</span>
+        <span>Github</span>
+        <span>Streamlit</span>
+        <span>MySQL</span>
+        <span>PowerBI</span>
+        <span>AWS</span>
+        <span>Microsoft Office Suite</span>
+        <span>Capcut</span>
+        <span>Canva</span>
+        <span>Responsive Design</span>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading">
+        <span>Contact</span>
+        <h2>Let’s build something great together.</h2>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="5" placeholder="What would you like to build?" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-status" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Adetola Coker. +2349045655090.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>  
+</html>
